@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Parag Rajeev Aher • Portfolio</title>
+	<meta name="description" content="Portfolio of Parag Aher, B.Tech in IT. Python, SQL, PySpark, Kafka, Airflow, AWS, ETL, Power BI.">
+	<meta property="og:title" content="Parag Rajeev Aher • Portfolio">
+	<meta property="og:description" content="Data Engineering enthusiast: Python, SQL, PySpark, Kafka, Airflow, AWS, ETL, Power BI.">
+	<meta property="og:type" content="website">
+	<meta name="color-scheme" content="light dark">
+	<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+	<style>
+		:root { --bg: #0b0c10; --card: #111318; --text: #e7e7ea; --muted: #a0a3ad; --accent: #4f46e5; --accent-2: #06b6d4; --border: #1e2230; }
+		* { box-sizing: border-box; }
+		html, body { margin: 0; padding: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+		body { background: linear-gradient(180deg, #0b0c10 0%, #0d1117 100%); color: var(--text); line-height: 1.6; }
+		.container { max-width: 1000px; margin: 0 auto; padding: 24px; }
+		header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0 24px; position: sticky; top: 0; backdrop-filter: blur(8px); background: color-mix(in oklab, #0d1117 85%, transparent); border-bottom: 1px solid var(--border); z-index: 10; }
+		.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+		.avatar { width: 44px; height: 44px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #4f46e5, #06b6d4); border: 1px solid var(--border); }
+		h1 { font-size: 1.4rem; margin: 0; }
+		nav a { color: var(--muted); text-decoration: none; margin-left: 14px; font-size: 0.95rem; }
+		nav a:hover { color: var(--text); }
+		.hero { position: relative; display: grid; grid-template-columns: 1.1fr; gap: 18px; padding: 40px 0 16px; overflow: hidden; }
+		.canvas-wrap { position: absolute; inset: 0; z-index: -1; }
+		#hero-canvas { width: 100%; height: 100%; display: block; }
+		.hero h2 { font-size: 2rem; margin: 0; }
+		.gradient { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+		.subtitle { color: var(--muted); max-width: 70ch; }
+		.cta { display: flex; gap: 12px; margin-top: 10px; }
+		.btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); color: var(--text); background: #0f1320; text-decoration: none; }
+		.btn.primary { background: linear-gradient(90deg, #4f46e5, #06b6d4); color: white; border: none; }
+		.grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+		.card { grid-column: span 12; padding: 18px; background: color-mix(in oklab, #0d1117 90%, #10141f); border: 1px solid var(--border); border-radius: 14px; }
+		.card h3 { margin: 0 0 6px; font-size: 1.1rem; }
+		.card p { margin: 8px 0 0; color: var(--muted); }
+		.section-title { font-size: 1.2rem; margin: 28px 0 12px; color: #c9cdf0; }
+		.list { display: grid; grid-template-columns: 1fr; gap: 10px; }
+		.kv { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+		.kv .k { color: #9aa0b4; }
+		.kv .v { color: var(--text); }
+		footer { margin: 32px 0 16px; color: var(--muted); font-size: 0.9rem; }
+		@media(min-width: 720px) {
+			.hero { grid-template-columns: 1.3fr 0.7fr; align-items: center; }
+			.card { grid-column: span 6; }
+			.list { grid-template-columns: repeat(2, 1fr); }
+		}
+	</style>
+</head>
+<body>
+	<header class="container">
+		<a class="brand" href="#top">
+			<div class="avatar" aria-hidden="true"></div>
+			<h1>Parag Rajeev Aher</h1>
+		</a>
+		<nav aria-label="Primary">
+			<a href="#about">About</a>
+			<a href="#projects">Projects</a>
+			<a href="#experience">Experience</a>
+			<a href="#education">Education</a>
+			<a href="#skills">Skills</a>
+			<a href="#contact">Contact</a>
+		</nav>
+	</header>
+
+	<main id="top" class="container">
+		<section class="hero" id="about">
+			<div class="canvas-wrap"><canvas id="hero-canvas"></canvas></div>
+			<div>
+				<h2>Hi, I’m <span class="gradient">Parag Aher</span></h2>
+				<p class="subtitle">A recent B.Tech in Information Technology graduate with strong foundations in Python, SQL, and Distributed Computing. Hands-on with PySpark, Apache Kafka, Airflow, AWS basics, and ETL workflows, plus data visualization using Power BI. Passionate about building reliable, scalable data pipelines and real-time streaming solutions that drive decision-making. I also enjoy solving DSA challenges and exploring modern data engineering practices.</p>
+				<div class="cta">
+					<a class="btn primary" href="#projects">View Projects</a>
+					<a class="btn" href="#contact">Contact</a>
+					<a class="btn" href="Parag_Aher_Resume.pdf" download>Download Resume</a>
+					<a class="btn" href="https://github.com/paragaher15" target="_blank" rel="noopener noreferrer">GitHub</a>
+				</div>
+			</div>
+			<div>
+				<div class="card">
+					<h3>Currently</h3>
+					<p>Data Engineering Intern at Cognify Technologies • Exploring streaming/ETL projects and sharpening DSA.</p>
+				</div>
+			</div>
+		</section>
+
+		<h2 class="section-title" id="projects">Projects</h2>
+		<div class="grid">
+			<div class="card">
+				<h3>Integrated Vehicle Safety System: Drowsiness Detection + Emergency Response</h3>
+				<p><strong>06/2024 – 05/2025</strong> • Arduino-based system using IR eye-blink sensors to detect driver fatigue and trigger alerts. Integrated GSM module for real-time GPS alerts and emergency call functionality via Bluetooth and serial communication.</p>
+			</div>
+			<div class="card">
+				<h3>Online Ecommerce – Shoe Store (Spam Corner)</h3>
+				<p><strong>08/2023 – 02/2024</strong> • Shoe marketplace for new and used shoes featuring premium brands (Nike, Gucci, etc.). Operates on demand-supply principles; curated inventory from fashion analysts; controlled releases when supply is low.</p>
+			</div>
+			<div class="card">
+				<h3>“ARYA” – The Government ChatBot</h3>
+				<p><strong>01/2023 – 03/2023</strong> • Rule-based chatbot to enhance citizen–government communication, designed for easy information access and bridging services.</p>
+			</div>
+		</div>
+
+		<h2 class="section-title" id="experience">Experience</h2>
+		<div class="list">
+			<div class="card">
+				<h3>Data Engineering Intern • Cognify Technologies</h3>
+				<p>Dates • Contributing to data workflows and improving streaming/ETL skills. Add bullets later.</p>
+			</div>
+		</div>
+
+		<h2 class="section-title" id="education">Education</h2>
+		<div class="list">
+			<div class="card">
+				<h3>B.E. in Information Technology</h3>
+				<p>Savitribai Phule Pune University (SPPU) • 09/2021 – 06/2025 • GPA: 7.53</p>
+				<p>Graduated June 2025. Hands-on academic projects in data processing, operating systems, and frontend development.</p>
+			</div>
+			<div class="card">
+				<h3>Higher Secondary Certificate (PCMB)</h3>
+				<p>Maharashtra State Board • 06/2020 – 03/2021</p>
+			</div>
+		</div>
+
+		<h2 class="section-title" id="skills">Skills</h2>
+		<div class="card">
+			<div class="kv">
+				<div><span class="k">Programming & Data Processing:</span> <span class="v">Python, SQL, Pandas, NumPy, C++</span></div>
+				<div><span class="k">Data Engineering:</span> <span class="v">Apache Spark, Apache Airflow, ETL Pipelines, Data Warehousing, Data Modeling</span></div>
+				<div><span class="k">Data Visualization & BI:</span> <span class="v">Power BI, Matplotlib, Seaborn</span></div>
+				<div><span class="k">Databases:</span> <span class="v">MySQL, MongoDB</span></div>
+				<div><span class="k">Cloud & DevOps:</span> <span class="v">AWS, Docker</span></div>
+				<div><span class="k">CS Fundamentals:</span> <span class="v">DBMS, OOP</span></div>
+			</div>
+		</div>
+
+		<h2 class="section-title" id="contact">Contact</h2>
+		<div class="card">
+			<p>Best way to reach me:</p>
+			<div class="kv">
+				<div><span class="k">GitHub:</span> <a class="v" href="https://github.com/paragaher15" target="_blank" rel="noopener noreferrer">github.com/paragaher15</a></div>
+				<div><span class="k">LinkedIn:</span> <a class="v" href="https://www.linkedin.com/in/parag-aher/" target="_blank" rel="noopener noreferrer">linkedin.com/in/parag-aher</a></div>
+			</div>
+		</div>
+	</main>
+
+	<footer class="container">
+		<p>© <span id="year"></span> Parag Rajeev Aher. All rights reserved.</p>
+	</footer>
+
+	<script>
+		// Footer year
+		document.getElementById('year').textContent = new Date().getFullYear();
+
+		// Three.js animated background
+		const canvas = document.getElementById('hero-canvas');
+		if (canvas && window.THREE) {
+			const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+			renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+			const scene = new THREE.Scene();
+			const camera = new THREE.PerspectiveCamera(55, 2, 0.1, 100);
+			camera.position.z = 6;
+
+			// Create a field of moving particles
+			const particleCount = 3500;
+			const positions = new Float32Array(particleCount * 3);
+			for (let i = 0; i < particleCount * 3; i += 3) {
+				positions[i] = (Math.random() - 0.5) * 20;
+				positions[i + 1] = (Math.random() - 0.5) * 10;
+				positions[i + 2] = (Math.random() - 0.5) * 10;
+			}
+			const geometry = new THREE.BufferGeometry();
+			geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+			const material = new THREE.PointsMaterial({ color: 0x6ea8fe, size: 0.02 });
+			const points = new THREE.Points(geometry, material);
+			scene.add(points);
+
+			// Subtle colored light gradient
+			const light1 = new THREE.PointLight(0x4f46e5, 2, 50);
+			light1.position.set(5, 5, 5);
+			scene.add(light1);
+			const light2 = new THREE.PointLight(0x06b6d4, 1.5, 50);
+			light2.position.set(-5, -2, 3);
+			scene.add(light2);
+
+			function resizeRendererToDisplaySize() {
+				const rect = canvas.parentElement.getBoundingClientRect();
+				renderer.setSize(rect.width, rect.height, false);
+				camera.aspect = rect.width / Math.max(rect.height, 1);
+				camera.updateProjectionMatrix();
+			}
+
+			let t = 0;
+			function animate() {
+				resizeRendererToDisplaySize();
+				t += 0.003;
+				points.rotation.y = t * 0.6;
+				points.rotation.x = Math.sin(t * 0.5) * 0.08;
+				material.size = 0.018 + Math.sin(t * 0.8) * 0.004;
+				renderer.render(scene, camera);
+				requestAnimationFrame(animate);
+			}
+			animate();
+
+			window.addEventListener('resize', resizeRendererToDisplaySize);
+		}
+	</script>
+</body>
+</html>
